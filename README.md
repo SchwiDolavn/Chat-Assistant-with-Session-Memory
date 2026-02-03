@@ -16,13 +16,13 @@ Thiết lập biến môi trường (đọc từ `.env`):
 
 ```bash
 set GOOGLE_API_KEY=YOUR_KEY
-set GOOGLE_MODEL=gemini-2.0-flash
+set GOOGLE_MODEL=gemini-2.5-flash
 ```
 
 Override model bằng CLI:
 
 ```bash
-python main.py --google-model gemini-2.0-flash
+python main.py --google-model gemini-2.5-flash
 ```
 
 ## Cách chạy demo
@@ -132,5 +132,6 @@ Final Prompt → LLM Response
 - Token counting dùng heuristic (`word` hoặc `char`), không dùng tokenizer thật.
 - Cần Google Gemini API để chạy LLM summarization + query understanding.
 - Clarifying questions có thể hơi generic với query thiếu ngữ cảnh.
+
 
 
