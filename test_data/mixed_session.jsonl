@@ -1,0 +1,8 @@
+{"role":"user","content":"I need a quick summary of the Q3 budget planning notes from last week."}
+{"role":"assistant","content":"Sure. The notes included hiring plans, marketing spend, and a tooling upgrade proposal."}
+{"role":"user","content":"I prefer we keep hiring to two roles max and avoid new software subscriptions."}
+{"role":"assistant","content":"Noted. I'll highlight those constraints in the summary."}
+{"role":"user","content":"Do it."}
+{"role":"assistant","content":"I can. Do you want a bullet summary or a narrative?"}
+{"role":"user","content":"Keep it short and email-ready."}
+{"role":"assistant","content":"Great, I'll draft a short email summary."}
